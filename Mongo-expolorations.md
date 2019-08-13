@@ -1,5 +1,3 @@
-Welcome to the react-jsonpath-editor wiki!
-
 Mongo expolorations
 
 ```js
@@ -108,3 +106,7 @@ console.log(JSON.stringify(queryAst, null, 2))
   ]
 }
 ```
+
+https://github.com/mongodb-js/mongodb-language-model
+
+![](https://raw.githubusercontent.com/mongodb-js/mongodb-language-model/master/docs/query_language_uml.png)
